@@ -7,6 +7,7 @@ func main() {
 	literals()
 	complexNumber()
 	typeConversion()
+	constDeclaration()
 	exercise1()
 	exercise2()
 	exercise3()
